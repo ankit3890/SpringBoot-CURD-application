@@ -22,18 +22,3 @@ A RESTful CRUD API application built with Spring Boot, Spring Data JPA, Hibernat
 | PUT | `/api/students` | Update student | Query param: `id`, Body: `UpdateStudentRequestDto` |
 | DELETE | `/api/students` | Hard delete student | Query param: `id` |
 | PATCH | `/api/students/delete-soft` | Soft delete student | Query param: `id` |
-
-## Setup & Running
-
-1. **Configure Database**: Update `src/main/resources/application.properties`:
-   ```properties
-   spring.datasource.url=jdbc:postgresql://localhost:1234/student_crud_db
-   spring.datasource.username=postgres
-   spring.datasource.password=2006
-   spring.jpa.hibernate.ddl-auto=update
-   ```
-
-2. **Run Application**:
-   ```bash
-   ./mvnw spring-boot:run
-   ```
